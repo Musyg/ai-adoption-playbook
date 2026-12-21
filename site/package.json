@@ -22,10 +22,10 @@
   "dependencies": {
     "entities": "9.0.0",
     "github-slugger": "2.0.0",
-    "marked": "18.2.0",
+    "marked": "18.4.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "sanitize-html": "2.18.2"
+    "sanitize-html": "2.19.0"
   },
   "devDependencies": {
     "@axe-core/playwright": "4.14.0",
